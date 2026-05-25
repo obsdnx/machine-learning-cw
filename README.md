@@ -34,9 +34,3 @@ The pipeline tracks, trains, and evaluates four diverse classifiers:
 * **Language:** Python 3.x
 * **Libraries:** `scikit-learn`, `numpy`, `pandas`, `scipy`, `matplotlib`
 
-## 🚀 Getting Started
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
-   cd your-repo-name
